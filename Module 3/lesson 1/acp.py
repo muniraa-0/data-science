@@ -1,0 +1,28 @@
+file = open("shopping.list.txt", "w")
+file.write("1. Dress\n")
+file.write("2. Shoes\n")
+file.write("3. Bag\n")
+file.close()
+print("Shopping list saved to shopping.list.txt")
+
+file = open("shopping.list.txt", "r")
+content = file.read()
+print("Shopping list\n")
+print(content)
+file.close()
+
+file = open("shopping.list.txt", "r")
+lines = file.readlines()
+print(f"You have {len(lines)} items in your shopping list")
+file.close()
+
+file = open("shopping.list.txt", "a")
+file.write("4. Sunglasses\n")
+file.write("5. Hat\n")
+file.close()
+print("New items added to the shopping list")
+
+file = open("shopping.list.txt", "r")
+print("Updated shopping list\n")
+print(file.read())
+file.close()
