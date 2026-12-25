@@ -1,0 +1,12 @@
+Coding Notes
+Topic: Python Programming
+Python is a popular programming language.
+Variables are used to store data.
+Loops help repeat instructions.
+
+History Notes
+Topic: Ancient History
+History teaches us about the past.
+Ancient civilizations built great monuments.
+The Egyptians built the pyramids.
+

@@ -1,0 +1,5 @@
+Coding Notes
+Topic: Python Programming
+Python is a popular programming language.
+Variables are used to store data.
+Loops help repeat instructions.
